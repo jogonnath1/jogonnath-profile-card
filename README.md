@@ -2,7 +2,7 @@
 
 # Personal Profile Card — Jogonnath Das Talukder
 
-**A responsive, zero-JavaScript personal profile card built exclusively with semantic HTML5 and modern CSS3.**
+**A responsive personal profile card built exclusively with semantic HTML5 and modern CSS3.**
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-0d9488?style=for-the-badge&logo=githubpages&logoColor=white)](https://jogonnath1.github.io/jogonnath-profile-card/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
@@ -33,7 +33,7 @@
 
 ## Overview
 
-This repository contains a modern, responsive **Personal Profile Card** designed and developed for **Jogonnath Das Talukder** using **100% pure HTML5 and CSS3**—with zero JavaScript, zero CSS frameworks, and zero external icon libraries (all UI icons are crisp, accessible inline SVGs).
+This repository contains a modern, responsive **Personal Profile Card** designed and developed for **Jogonnath Das Talukder** using **100% pure HTML5 and CSS3**—without external CSS frameworks or external icon libraries (all UI icons are crisp, accessible inline SVGs).
 
 It showcases a two-column editorial card layout featuring an interactive **Pearl / Midnight** theme toggle powered entirely by CSS `:checked` state selectors, custom properties, CSS Grid, Flexbox, and print-ready stylesheets.
 
@@ -53,7 +53,7 @@ It showcases a two-column editorial card layout featuring an interactive **Pearl
 
 ## Key Features
 
-- **Pure-CSS Theme Switcher (`Pearl Mode` / `Midnight`):** Interactive light/dark toggle built solely with an accessible hidden checkbox (`role="switch"`), `:checked` combinators, `body:has(.theme-checkbox:checked)`, and CSS custom properties.
+- **Pure-CSS Theme Switcher (`Midnight` Default / `Pearl Mode`):** Interactive dark/light toggle built solely with an accessible hidden checkbox (`role="switch"`, `checked` by default), `:checked` combinators, `:has()` canvas background matching, and CSS custom properties.
 - **Identity Sidebar & Framed Portrait:** Circular portrait (`images/profile.jpg`) inside a multi-stop gradient ring (`.photo-ring`) with hover scale transitions, role tagline, location badge, languages bar, recognition tags, and key CV metrics (`26+` Tech Certs, `3×` IEEE Best Ambassador, `5.00` HSC & SSC GPA).
 - **Short Introduction & Core Skills:** Concise professional bio paired with a wrapped list of technical skill chips (Python, C/C++, Java, SQL, Generative & Agentic AI, Hadoop & Spark, System Design, DevOps & Cyber Security, Research & Data Analysis).
 - **Educational Information Timeline:** Vertical CSS timeline detailing B.Sc. in CSE (Leading University), HSC Science (Border Guard Public School & College, GPA `5.00 / 5.00`), and SSC Science (The Aided High School, GPA `5.00 / 5.00`).
@@ -90,10 +90,13 @@ It showcases a two-column editorial card layout featuring an interactive **Pearl
 
 ```text
 jogonnath-profile-card/
-├── index.html          # Semantic HTML5 markup for the profile card
-├── style.css           # Pure CSS3 layout, design tokens, theme toggle & media queries
+├── .github/
+│   └── workflows/
+│       └── deploy.yml  # GitHub Actions workflow for GitHub Pages deployment
 ├── images/
 │   └── profile.jpg     # Portrait photograph (154×154 rendered inside 164×164 ring)
+├── index.html          # Semantic HTML5 markup for the profile card
+├── style.css           # Pure CSS3 layout, design tokens, theme toggle & media queries
 ├── README.md           # Project documentation
 ├── LICENSE             # MIT License
 └── .gitignore          # Ignore rules for OS, editor, and log files
@@ -127,12 +130,11 @@ No build tools, package managers, or runtime dependencies are required—only a 
 
 ## Deployment (GitHub Pages)
 
-This project is a static site and deploys directly from the `main` branch root:
+This project deploys automatically via GitHub Actions ([`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)) on every push to `main`:
 
-1. Push the repository to GitHub on the `main` branch.
-2. Open **Settings → Pages** in your GitHub repository.
-3. Under **Build and deployment**, set **Source** to **Deploy from a branch**, select **`main`** and **`/ (root)`**, and click **Save**.
-4. Access the published page at:
+1. Push changes to the `main` branch.
+2. Under **Settings → Pages**, ensure **Source** is set to **GitHub Actions**.
+3. Access the published page at:
    `https://jogonnath1.github.io/jogonnath-profile-card/`
 
 ---
