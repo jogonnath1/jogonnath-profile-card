@@ -98,6 +98,7 @@ body {
   background-color: #eef2f7;
 }
 
+html:has(.theme-checkbox:checked),
 body:has(.theme-checkbox:checked) {
   background-color: #060b16;
 }
