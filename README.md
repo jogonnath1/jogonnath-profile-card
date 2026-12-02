@@ -7,7 +7,6 @@
 [![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-0d9488?style=for-the-badge&logo=githubpages&logoColor=white)](https://jogonnath1.github.io/jogonnath-profile-card/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![Pure CSS](https://img.shields.io/badge/JavaScript-0%25_Pure_CSS-0f766e?style=for-the-badge)](style.css)
 [![License: MIT](https://img.shields.io/badge/License-MIT-d97706?style=for-the-badge)](LICENSE)
 
 [View Live Site](https://jogonnath1.github.io/jogonnath-profile-card/) · [Report an Issue](https://github.com/jogonnath1/jogonnath-profile-card/issues) · [Contact](#contact)
