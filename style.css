@@ -87,7 +87,7 @@
 }
 
 html {
-  background-color: #eef2f7;
+  background-color: #060b16;
 }
 
 body {
@@ -95,12 +95,12 @@ body {
   line-height: 1.6;
   color: var(--text-primary);
   min-height: 100vh;
-  background-color: #eef2f7;
+  background-color: #060b16;
 }
 
-html:has(.theme-checkbox:checked),
-body:has(.theme-checkbox:checked) {
-  background-color: #060b16;
+html:has(.theme-checkbox:not(:checked)),
+body:has(.theme-checkbox:not(:checked)) {
+  background-color: #eef2f7;
 }
 
 .page-canvas {
